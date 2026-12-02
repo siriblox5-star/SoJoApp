@@ -1,1 +1,8 @@
 
+{
+  "appId": "com.sojo.app",
+  "appName": "SoJoApp",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
+
